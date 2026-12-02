@@ -1,0 +1,11 @@
+{
+  "name": "site-e-loja-pix-whatsapp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site institucional da Tornearia Modelo. Estático, sem build.",
+  "scripts": {
+    "dev": "npx --yes serve@14.2.4 .",
+    "lint:html": "npx --yes html-validate@9.4.1 index.html loja.html 404.html",
+    "check": "npm run lint:html"
+  }
+}
